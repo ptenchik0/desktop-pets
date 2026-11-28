@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop-pets\n"
+"Language: ru\n"
+"Language-Team: Russian\n"
+"Last-Translator: ptenchik0 <ptenchik0@users.noreply.github.com>\n"
+"PO-Revision-Date: 2026-11-29 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: desktop-pets@ptenchik0/prefs.js:10
+msgid "Sleepyhead: sleeps nearly all the time"
+msgstr "Соня: почти всё время спит"
+
+#: desktop-pets@ptenchik0/prefs.js:11
+msgid "Lazy: sleeps a lot, sometimes takes a walk"
+msgstr "Ленивая: много спит, иногда гуляет"
+
+#: desktop-pets@ptenchik0/prefs.js:12
+msgid "Ordinary: sleeps, walks, plays now and then"
+msgstr "Обычная: спит, гуляет, иногда играет"
+
+#: desktop-pets@ptenchik0/prefs.js:13
+msgid "Playful: often runs, hunts and plays with the cursor"
+msgstr "Игривая: часто бегает, охотится и играет с курсором"
+
+#: desktop-pets@ptenchik0/prefs.js:14
+msgid "Hyperactive: dashes around, hunts and almost always plays with the cursor"
+msgstr "Гиперактивная: носится, охотится и почти всегда играет с курсором"
+
+#: desktop-pets@ptenchik0/prefs.js:81
+msgid "Pet"
+msgstr "Питомец"
+
+#: desktop-pets@ptenchik0/prefs.js:83
+msgid "Animal"
+msgstr "Животное"
+
+#: desktop-pets@ptenchik0/prefs.js:94
+msgid "Size"
+msgstr "Размер"
+
+#: desktop-pets@ptenchik0/prefs.js:94
+msgid "Pet height in pixels"
+msgstr "Высота питомца в пикселях"
+
+#: desktop-pets@ptenchik0/prefs.js:98
+msgid "Behavior"
+msgstr "Поведение"
+
+#: desktop-pets@ptenchik0/prefs.js:99
+msgid "Activity"
+msgstr "Активность"
+
+#: desktop-pets@ptenchik0/prefs.js:103
+msgid "Cursor reaction radius"
+msgstr "Радиус реакции на курсор"
+
+#: desktop-pets@ptenchik0/prefs.js:104
+msgid "Pixels from the pet"
+msgstr "В пикселях от питомца"
+
+#: desktop-pets@ptenchik0/prefs.js:109
+msgid "Habits"
+msgstr "Привычки"
+
+#: desktop-pets@ptenchik0/prefs.js:110
+msgid "What the pet is allowed to do"
+msgstr "Что питомцу можно делать"
+
+#: desktop-pets@ptenchik0/prefs.js:135
+msgid "Display"
+msgstr "Отображение"
+
+#: desktop-pets@ptenchik0/prefs.js:136
+msgid "Hide in fullscreen"
+msgstr "Прятать в полноэкранном режиме"
+
+#: desktop-pets@ptenchik0/prefs.js:136
+msgid "Games, videos and presentations"
+msgstr "Игры, видео и презентации на весь экран"
+
+#: desktop-pets@ptenchik0/animals/cat/animal.json
+msgid "Cat"
+msgstr "Кошка"
+
+#: desktop-pets@ptenchik0/animals/cat/animal.json desktop-pets@ptenchik0/animals/dog/animal.json
+msgid "Runs"
+msgstr "Бегает"
+
+#: desktop-pets@ptenchik0/animals/cat/animal.json desktop-pets@ptenchik0/animals/dog/animal.json
+msgid "Sleeps in a bed"
+msgstr "Спит в лежанке"
+
+#: desktop-pets@ptenchik0/animals/cat/animal.json
+msgid "Uses the litter box"
+msgstr "Ходит в лоток"
+
+#: desktop-pets@ptenchik0/animals/cat/animal.json desktop-pets@ptenchik0/animals/dog/animal.json
+msgid "Plays with the cursor"
+msgstr "Играет с курсором"
+
+#: desktop-pets@ptenchik0/animals/cat/animal.json desktop-pets@ptenchik0/animals/dog/animal.json
+msgid "Hunts flies"
+msgstr "Охотится на мух"
+
+#: desktop-pets@ptenchik0/animals/dog/animal.json
+msgid "Dog"
+msgstr "Собака"
+
+#: desktop-pets@ptenchik0/animals/dog/animal.json
+msgid "Wags its tail"
+msgstr "Виляет хвостом"

@@ -1,0 +1,109 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop-pets\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: desktop-pets@ptenchik0/prefs.js:10
+msgid "Sleepyhead: sleeps nearly all the time"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:11
+msgid "Lazy: sleeps a lot, sometimes takes a walk"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:12
+msgid "Ordinary: sleeps, walks, plays now and then"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:13
+msgid "Playful: often runs, hunts and plays with the cursor"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:14
+msgid "Hyperactive: dashes around, hunts and almost always plays with the cursor"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:81
+msgid "Pet"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:83
+msgid "Animal"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:94
+msgid "Size"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:94
+msgid "Pet height in pixels"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:98
+msgid "Behavior"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:99
+msgid "Activity"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:103
+msgid "Cursor reaction radius"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:104
+msgid "Pixels from the pet"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:109
+msgid "Habits"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:110
+msgid "What the pet is allowed to do"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:135
+msgid "Display"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:136
+msgid "Hide in fullscreen"
+msgstr ""
+
+#: desktop-pets@ptenchik0/prefs.js:136
+msgid "Games, videos and presentations"
+msgstr ""
+
+#: desktop-pets@ptenchik0/animals/cat/animal.json
+msgid "Cat"
+msgstr ""
+
+#: desktop-pets@ptenchik0/animals/cat/animal.json desktop-pets@ptenchik0/animals/dog/animal.json
+msgid "Runs"
+msgstr ""
+
+#: desktop-pets@ptenchik0/animals/cat/animal.json desktop-pets@ptenchik0/animals/dog/animal.json
+msgid "Sleeps in a bed"
+msgstr ""
+
+#: desktop-pets@ptenchik0/animals/cat/animal.json
+msgid "Uses the litter box"
+msgstr ""
+
+#: desktop-pets@ptenchik0/animals/cat/animal.json desktop-pets@ptenchik0/animals/dog/animal.json
+msgid "Plays with the cursor"
+msgstr ""
+
+#: desktop-pets@ptenchik0/animals/cat/animal.json desktop-pets@ptenchik0/animals/dog/animal.json
+msgid "Hunts flies"
+msgstr ""
+
+#: desktop-pets@ptenchik0/animals/dog/animal.json
+msgid "Dog"
+msgstr ""
+
+#: desktop-pets@ptenchik0/animals/dog/animal.json
+msgid "Wags its tail"
+msgstr ""

@@ -1,0 +1,10 @@
+# build output
+dist/
+desktop-pets@ptenchik0/schemas/gschemas.compiled
+desktop-pets@ptenchik0/locale/
+
+# generated previews (tools/gen_*.py); curated screenshots live in docs/
+preview/
+
+__pycache__/
+*.pyc

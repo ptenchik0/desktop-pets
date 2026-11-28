@@ -1,0 +1,70 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    # 22.04 ships GNOME 42 libraries (gjs 1.72, glib 2.72), matching the supported Shell.
+    runs-on: ubuntu-22.04
+    env:
+      EXT: desktop-pets@ptenchik0
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libglib2.0-bin gettext python3-gi python3-gi-cairo python3-cairo gir1.2-rsvg-2.0 zip
+
+      - name: JavaScript syntax
+        run: |
+          # GNOME 42 extensions are classic scripts (not ES modules).
+          find "$EXT" -name '*.js' -print0 | while IFS= read -r -d '' f; do
+            echo "$f"; node --check "$f"
+          done
+
+      - name: Settings schema
+        run: glib-compile-schemas --strict --dry-run "$EXT/schemas"
+
+      - name: Translations complete and in sync
+        run: python3 tools/i18n.py check
+
+      - name: Manifests reference existing sprites
+        run: |
+          python3 - <<'EOF'
+          import json, pathlib, sys
+          bad = 0
+          for manifest in pathlib.Path("desktop-pets@ptenchik0/animals").glob("*/animal.json"):
+              m, d = json.loads(manifest.read_text()), manifest.parent
+              files = [f for a in m["animations"].values() for f in a["frames"]]
+              files += [p[k] for p in m.get("props", {}).values() for k in ("back", "front")]
+              for f in files:
+                  if not (d / f).exists():
+                      print(f"{manifest}: missing {f}"); bad += 1
+              if m["defaultAnimation"] not in m["animations"]:
+                  print(f"{manifest}: defaultAnimation missing"); bad += 1
+          sys.exit(bad > 0)
+          EOF
+
+      - name: Sprites match their generators
+        run: |
+          python3 tools/gen_cat.py
+          python3 tools/gen_dog.py
+          git diff --exit-code -- "$EXT/animals" || {
+            echo "::error::Sprites are out of date: run tools/gen_*.py and commit the result"; exit 1; }
+
+      - name: Package
+        run: |
+          glib-compile-schemas "$EXT/schemas"
+          python3 tools/i18n.py compile "$EXT"
+          mkdir -p dist
+          (cd "$EXT" && zip -r "../dist/$EXT.shell-extension.zip" \
+            metadata.json extension.js prefs.js lib animals schemas locale)
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.EXT }}.shell-extension
+          path: dist/*.zip

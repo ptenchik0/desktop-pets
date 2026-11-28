@@ -1,0 +1,172 @@
+{
+  "id": "dog",
+  "name": "Dog",
+  "referenceHeight": 140,
+  "defaultAnimation": "sit",
+  "physics": {
+    "walkSpeed": 90,
+    "runSpeed": 300,
+    "gravity": 1800,
+    "maxJump": 200,
+    "hangTime": 0.25
+  },
+  "animations": {
+    "sit": {
+      "frames": [
+        "sprites/sit.svg"
+      ],
+      "fps": 1,
+      "loop": true
+    },
+    "walk": {
+      "frames": [
+        "sprites/walk1.svg",
+        "sprites/walk2.svg",
+        "sprites/walk3.svg",
+        "sprites/walk4.svg"
+      ],
+      "fps": 7,
+      "loop": true
+    },
+    "run": {
+      "frames": [
+        "sprites/run1.svg",
+        "sprites/run2.svg",
+        "sprites/run3.svg",
+        "sprites/run4.svg"
+      ],
+      "fps": 10,
+      "loop": true
+    },
+    "curl": {
+      "frames": [
+        "sprites/sit.svg",
+        "sprites/loaf.svg",
+        "sprites/sleep1.svg"
+      ],
+      "fps": 2.5,
+      "loop": false
+    },
+    "sleep": {
+      "frames": [
+        "sprites/sleep1.svg",
+        "sprites/sleep2.svg"
+      ],
+      "fps": 0.6,
+      "loop": true
+    },
+    "wake": {
+      "frames": [
+        "sprites/sleep1.svg",
+        "sprites/loaf.svg",
+        "sprites/sit.svg"
+      ],
+      "fps": 2.5,
+      "loop": false
+    },
+    "happy": {
+      "frames": [
+        "sprites/sit_happy.svg"
+      ],
+      "fps": 1,
+      "loop": true
+    },
+    "play": {
+      "frames": [
+        "sprites/play1.svg",
+        "sprites/play2.svg"
+      ],
+      "fps": 4,
+      "loop": true
+    },
+    "reach": {
+      "frames": [
+        "sprites/pounce1.svg"
+      ],
+      "fps": 1,
+      "loop": true
+    },
+    "press": {
+      "frames": [
+        "sprites/pounce2.svg"
+      ],
+      "fps": 1,
+      "loop": true
+    },
+    "wag": {
+      "frames": [
+        "sprites/wag1.svg",
+        "sprites/wag2.svg"
+      ],
+      "fps": 6,
+      "loop": true
+    }
+  },
+  "props": {
+    "bed": {
+      "back": "sprites/bed_back.svg",
+      "front": "sprites/bed_front.svg",
+      "appearDistance": [
+        120,
+        360
+      ]
+    }
+  },
+  "behaviors": {
+    "sit": {
+      "weight": 1,
+      "minDuration": 3,
+      "maxDuration": 10
+    },
+    "wag": {
+      "type": "sit",
+      "animation": "wag",
+      "weight": 0.8,
+      "minDuration": 2,
+      "maxDuration": 5,
+      "label": "Wags its tail"
+    },
+    "walk": {
+      "weight": 1,
+      "minDistance": 80
+    },
+    "run": {
+      "type": "walk",
+      "weight": 0.4,
+      "animation": "run",
+      "speed": "runSpeed",
+      "minDistance": 250,
+      "label": "Runs"
+    },
+    "sleep": {
+      "weight": 0.5,
+      "prop": "bed",
+      "minDuration": 40,
+      "maxDuration": 90,
+      "zzzOffset": [
+        22,
+        -70
+      ],
+      "emote": "heart",
+      "label": "Sleeps in a bed"
+    },
+    "cursor": {
+      "maxDuration": 12,
+      "maxJumps": 4,
+      "label": "Plays with the cursor"
+    },
+    "fly": {
+      "weight": 0.4,
+      "catchChance": 0.4,
+      "spawnDistance": [
+        150,
+        350
+      ],
+      "spawnHeight": [
+        1.3,
+        2.1
+      ],
+      "label": "Hunts flies"
+    }
+  }
+}

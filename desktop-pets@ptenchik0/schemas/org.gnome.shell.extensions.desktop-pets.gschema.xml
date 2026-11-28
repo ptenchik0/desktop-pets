@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.desktop-pets"
+          path="/org/gnome/shell/extensions/desktop-pets/">
+    <key name="animal" type="s">
+      <default>'cat'</default>
+      <summary>Animal id (folder name in animals/)</summary>
+    </key>
+    <key name="activity" type="i">
+      <range min="0" max="100"/>
+      <default>50</default>
+      <summary>Activity level: 0 = sleepy, 100 = hyperactive</summary>
+    </key>
+    <key name="size" type="i">
+      <range min="48" max="256"/>
+      <default>96</default>
+      <summary>Pet height in logical pixels</summary>
+    </key>
+    <key name="reaction-distance" type="i">
+      <range min="20" max="400"/>
+      <default>100</default>
+      <summary>Cursor distance (px) that attracts the pet</summary>
+    </key>
+    <key name="disabled-behaviors" type="as">
+      <default>[]</default>
+      <summary>Behavior ids (from animal.json) the pet should not do</summary>
+    </key>
+    <key name="hide-in-fullscreen" type="b">
+      <default>true</default>
+      <summary>Hide the pet while a fullscreen window is on its monitor</summary>
+    </key>
+  </schema>
+</schemalist>

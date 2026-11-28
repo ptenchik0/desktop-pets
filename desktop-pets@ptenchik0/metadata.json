@@ -1,0 +1,16 @@
+{
+  "uuid": "desktop-pets@ptenchik0",
+  "name": "Desktop Pets",
+  "description": "Line-art pets (a cat or a dog) living at the bottom of your screen: they walk, nap in a bed, chase flies and play with the cursor. Activity, size and habits are configurable.",
+  "shell-version": [
+    "42"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.desktop-pets",
+  "session-modes": [
+    "user"
+  ],
+  "version": 1,
+  "url": "https://github.com/ptenchik0/desktop-pets",
+  "version-name": "1.0.0",
+  "gettext-domain": "desktop-pets"
+}
